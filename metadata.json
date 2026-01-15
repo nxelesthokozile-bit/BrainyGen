@@ -1,0 +1,7 @@
+{
+  "name": " BrainyGen",
+  "description": "A specialized educational content generation platform allowing students to manage textbooks and generate multimodal study materials.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
